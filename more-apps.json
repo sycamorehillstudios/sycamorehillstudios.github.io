@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-11",
+  "updated": "2026-12-02",
   "note": "The 'More from Sycamore Hill' list. Apps show entries with live=true, minus themselves. Flip live when an app is approved.",
   "apps": [
     {
@@ -29,6 +29,13 @@
       "name": "Capeblast",
       "tagline": "Auto-firing hero action across 24 worlds",
       "icon": "https://play-lh.googleusercontent.com/QFDVdWbhTSPZ5Eu3pPWS6pGb7y7EfaA19J8QDY_czaCUfgTzOSahemdlo4A2IOyqh8uAE61C74rx180JUV25iQ=s192",
+      "live": true
+    },
+    {
+      "package": "com.sycamorehillstudios.lighthouse",
+      "name": "Lighthouse",
+      "tagline": "Idle tower defense against the dark sea",
+      "icon": "https://play-lh.googleusercontent.com/QM0CIXApJuvZrtGNRnKrrGsrY_CaKvQAPyokixR0vozw49vvgb4nIWqbh02-cYrr7uNIINOM7B9WN1y4ZmFDmw=s192",
       "live": true
     },
     {
