@@ -1,8 +1,15 @@
 {
   "version": 1,
-  "updated": "2026-12-02",
+  "updated": "2026-12-20",
   "note": "The 'More from Sycamore Hill' list. Apps show entries with live=true, minus themselves. Flip live when an app is approved.",
   "apps": [
+    {
+      "package": "com.sycamorehillstudios.idleorbit2",
+      "name": "Idle Orbit 2",
+      "tagline": "Merge satellites and orbit 100 planets",
+      "icon": "https://play-lh.googleusercontent.com/EuNG7xsjkl44wGNOy9yno-6p_UkVhtCJNdKdvtvKUpUUuSN3xzJE3nJLGZ8_RHIrZJrK5gIWm2ynricYAOWqCA=s192",
+      "live": true
+    },
     {
       "package": "com.sycamorehillstudios.neonswarm",
       "name": "Neon Swarm",
