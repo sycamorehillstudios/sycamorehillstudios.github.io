@@ -18,6 +18,13 @@
       "live": true
     },
     {
+      "package": "com.sycamorehillstudios.idlepainter",
+      "name": "Idle Painter",
+      "tagline": "Watch brushes paint pixel art for your museum",
+      "icon": "https://play-lh.googleusercontent.com/dCxRGQEbfrDhfXgtdqXcpB3dkju4C_hyE3D6rKUaCt-P-FjhXpPFAZ8JcrkoQkB3tZ33cMUzJNVFJwRa0RnfZw=s192",
+      "live": true
+    },
+    {
       "package": "com.sycamorehillstudios.neonswarm",
       "name": "Neon Swarm",
       "tagline": "Slash glowing swarms with a trail of light",
